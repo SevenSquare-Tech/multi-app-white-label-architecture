@@ -3,6 +3,7 @@
 
 This project is a **multi-app white-label React Native architecture** designed to support multiple tenants (brands) from a single codebase.
 
+[A Complete Guide to Build a Multi-App White Label Architecture in React Native.](https://www.sevensquaretech.com/multi-app-white-label-architecture-react-native-with-github-code)
 ---
 
 ## 🚀 Tech Stack
